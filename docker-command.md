@@ -3,4 +3,4 @@
 * docker run
 * docker start
 * docker stop
-* docker exe
+* docker exec
