@@ -9,3 +9,5 @@ RUN apk add --update redis
 # as a container 
 CMD ["redis-server"]
 ```
+
+![](https://i.imgur.com/6xsS3dU.png)
